@@ -1,0 +1,6 @@
+langchain
+langchain-community
+langchain_deepseek
+sqlalchemy
+python-dotenv
+pydantic
