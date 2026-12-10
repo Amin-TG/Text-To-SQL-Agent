@@ -85,6 +85,11 @@ Two distinct control paths, as required:
 
 ## Sample runs
 
+| # | Question | Path |
+|---|---|---|
+| 1 | List all customers whose phone number starts with '0912'. | generate → execute → semantic (no change) |
+| 2 | Report the total balance of all inactive (Inactive) accounts. | generate → execute → semantic (no change) |
+
 Raw outputs are in `scratch.ipynb`.
 
 ## Design notes
