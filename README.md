@@ -96,7 +96,7 @@ Raw outputs are in `scratch.ipynb`.
 
 - **`"Transaction"` is quoted in the schema.** `Transaction` is a SQLite
   reserved keyword. The schema string tells the model to use `"Transaction"`
-  so generation produces valid SQL on the first try. Without this,almost every
+  so generation produces valid SQL on the first try. Without this, almost every
   Transaction query would enter the repair loop — which would mask a schema
   contract bug as a model mistake.
 - **`CANNOT_ANSWER` is a sentinel.** The generation prompt returns this exact
